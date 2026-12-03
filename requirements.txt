@@ -1,0 +1,6 @@
+langchain-core>=0.3
+langchain-openai>=0.2   # used when OPENAI_API_KEY is set
+scikit-learn>=1.4
+pandas>=2.0
+streamlit>=1.46
+pytest>=8.0
